@@ -1,0 +1,10 @@
+{
+    "name": "My Server",
+    "host": "smkniu.sch.id",
+    "protocol": "ftp",
+    "port": 21,
+    "username": "smkniu.sch.id",
+    "password": "padangsaja",
+    "remotePath": "/",
+    "uploadOnSave": true
+}
